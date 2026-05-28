@@ -1,4 +1,4 @@
-package cursus
+package main
 
 func ToCapitalize(text string) string {
 	for {
